@@ -89,8 +89,8 @@ symbol: target-gene symbol of protein coding genes, based on RefSeq annotations 
 - `distance`: distance between mid-points of gene promoter and enhancer regions. Promoters are defined as 1.5kb upstream and 0.5kb downstream regions of TSS of coding genes.
 - `cca`: first canonical correlation coefficient. It is based on the enrichment of DNase-seq and H3K27ac for enhancers and DNase-seq, H3K27ac and H3K4me3 for promoters.
 - `HC`: Hierarchical Contact (HC) score. HC score is proportional to the likelihood of enhancer-promoter pairs co-localization within hierarchy of TADs across multiple Hi-C matrices.
-- `Pval.raw`: -log10 p-value obtained by testing the canonical correlation coefficient. It quantifies the amount of evidence provided by the data for the presence of synchronized activity between the enhancer and promoter gene.
-- `Pval.adapt`: -log10 adjusted p-values by considering the 3D co-localization information encoded in the HC score.
+- `Pval.raw`: -log2 p-value obtained by testing the canonical correlation coefficient. It quantifies the amount of evidence provided by the data for the presence of synchronized activity between the enhancer and promoter gene.
+- `Pval.adapt`: -log2 adjusted p-values by considering the 3D co-localization information encoded in the HC score.
 - `GTEx`, `PancanQTL`, `pcHiC`: 1 if supported by the Genotype-Tissue Expression project, the pan-cancer eQTL analysis, or capture Hi-C experiments, respectively.
 
 For any further details, please refer to the *Materials and methods* section of the paper.
